@@ -83,15 +83,15 @@ const ROADMAP = [
 
 const QUICK_LINKS = [
   {
-    title: "Cognito application form",
-    desc: "FDLAPPLICATION (secure upload)",
-    href: "https://www.cognitoforms.com/FDLParcelNetworkLtd/FDLAPPLICATION",
-    badge: "Cognito",
+    title: "Join FDL application form",
+    desc: "Apply online (secure upload)",
+    href: "https://join.fdlparcel.com/?ref=57XX7TV",
+    badge: "Join FDL",
   },
   {
     title: "Message on WhatsApp",
-    desc: "+44 7776 770606",
-    href: "https://wa.me/message/RAMFPRIYAJARA1",
+    desc: "07836 651950",
+    href: "https://wa.me/message/2IM5M6S5ZLTOA1",
     badge: "WhatsApp",
   },
 ];
@@ -465,7 +465,7 @@ export default function RecruitmentPage() {
             Ready to get started?
           </div>
           <p className="mx-auto mt-3 max-w-3xl text-slate-700">
-            Start with the assistant for clear answers, then use the Cognito form when you’re ready.
+            Start with the assistant for clear answers, then use the Join FDL form when you’re ready.
           </p>
 
           <div className="mt-6 flex flex-wrap justify-center gap-3">
@@ -473,7 +473,7 @@ export default function RecruitmentPage() {
               Ask the Assistant
             </a>
             <a
-              href="https://www.cognitoforms.com/FDLParcelNetworkLtd/FDLAPPLICATION"
+              href="https://join.fdlparcel.com/?ref=57XX7TV"
               target="_blank"
               rel="noreferrer"
               className="btn btn-secondary"
